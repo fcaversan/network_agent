@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs (tracked separately, not in repo)
+logs/
+
+# Temp/probe files
+_*.py
+_*.html
